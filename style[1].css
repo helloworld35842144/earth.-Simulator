@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; overflow: hidden; background: #101827; color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#earth-container { width: 100vw; height: 100vh; }
+#earth-container canvas { display: block; }
+#panel {
+  position: absolute; z-index: 2; top: 18px; left: 18px;
+  width: min(310px, calc(100vw - 36px)); padding: 18px;
+  background: rgba(10, 20, 35, .90); border: 1px solid rgba(255,255,255,.18);
+  border-radius: 13px; box-shadow: 0 8px 28px rgba(0,0,0,.25);
+}
+h1 { margin: 0 0 7px; font-size: 20px; }
+.hint { margin: 0 0 15px; color: #c4d0df; font-size: 12px; line-height: 1.5; }
+label { display: flex; justify-content: space-between; gap: 8px; margin-top: 15px; font-size: 13px; }
+label strong { white-space: nowrap; }
+input[type="range"] { width: 100%; margin: 9px 0 0; accent-color: #70b8ff; cursor: pointer; }
+#result { margin-top: 17px; padding: 12px; border-radius: 9px; background: rgba(255,255,255,.10); font-size: 13px; line-height: 1.7; }
+.legend { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; margin-top: 13px; color: #e4ebf4; font-size: 12px; }
+.legend div { display: flex; align-items: center; gap: 7px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.ice { background: #eaf8ff; } .forest { background: #16834c; }
+.grass { background: #a6ad45; } .desert { background: #d6a34f; }
+@media (max-width: 600px) {
+  #panel { top: 10px; left: 10px; padding: 13px; width: min(270px, calc(100vw - 20px)); }
+  h1 { font-size: 17px; }
+  .hint { font-size: 11px; }
+}
